@@ -1,5 +1,21 @@
+# Java
+*.class
+*.jar
+target/
+build/
+.mvn/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Secrets
 .env
-*.key
+.env.*
 *.pem
+*.key
+
+# OS
 .DS_Store
-__pycache__/
